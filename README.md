@@ -13,10 +13,9 @@ This web app demonstrates the use of the Web Bluetooth API for monitoring a joys
  1. Go to [project-root]
  2. Open a Terminal/Cmd/PowerShell/Bash there
  3. Install a simple http-server by running the following command
-    > npm install -g http-server
+    > npm install
  4. Run the http server in the project root by running the following command
-    > http-server
-    ![http-server](images/http-server.png)
+    > npm run dev
  5. Open the application in a web browser
     > [!NOTE]  
     > The local address of the application is displayed in the console once the server is up and ready to process the requests.
